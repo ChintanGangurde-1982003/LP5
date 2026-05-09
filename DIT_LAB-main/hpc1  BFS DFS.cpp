@@ -1,7 +1,9 @@
 // For Execution
 // g++ hpc1.cpp -o hpc1
 // ./hpc1
-
+//sudo apt update && sudo apt install build-essential -y
+//nano hpc1.cpp
+//g++ -fopenmp hpc1.cpp -o hpc1
 
 #include<bits/stdc++.h>
 #include<omp.h>
